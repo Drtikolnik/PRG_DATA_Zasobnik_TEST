@@ -53,7 +53,7 @@ while(pokracovat){
             break;
 
         case 6:
-
+            z.printToFile();
             break;
 
         case 7:
