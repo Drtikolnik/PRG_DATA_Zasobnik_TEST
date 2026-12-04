@@ -32,7 +32,7 @@ Scanner sc = new Scanner(System.in);
 
 
 /// ///////
-    public void pridatDoZasobnikuObjekt(Misto misto){
+    public void pushObject(Misto misto){
         if(top == kapacita-1){
             System.out.println("Seznam míst je plný");
         }else{

@@ -10,10 +10,10 @@ Misto m2 = new Misto("Brno", "Morava", 1);
 Misto m3 = new Misto("ňů jork", "jů es ej", 45);
 Misto m4 = new Misto("bejžink", "čajna", 2);
 
-z.pridatDoZasobnikuObjekt(m1);
-z.pridatDoZasobnikuObjekt(m2);
-z.pridatDoZasobnikuObjekt(m3);
-z.pridatDoZasobnikuObjekt(m4);
+z.pushObject(m1);
+z.pushObject(m2);
+z.pushObject(m3);
+z.pushObject(m4);
 
 System.out.println("--+Zadej nové místo+--");
 z.push();
